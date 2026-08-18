@@ -21,4 +21,3 @@ const personaje = prompt ("Ingresa tu personaje favorito de la serie");
 const favorito = prompt ("¿Por qué es tu favorito?");
 console.log("Mi serie favorita es "  + pelicula + "\n" + "Es mi favorita porque es muy entretenida y mi personaje favorito es " + personaje + "\n" +"¿por qué? " + favorito );
 
-/**CONDICIONALES */
